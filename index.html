@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+ <link rel="stylesheet" href="output/output.css">
+  <title>Tailwind CSS Flexbox Customer Review</title>
+</head>
+
+<body class=" body 2xl:max-w-screen-2xl 2xl:mx-auto">
+  <!-- header -->
+ <header class="bg-secondary p-6 text-text relative">
+        <nav class="flex justify-between items-center ">
+            <a href="" class="text-accent">JD</a>
+            <ul class="flex flex-row gap-5 xl:text-2xl">
+                <li><a href="">Home</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Services</a></li>
+                <li><a href="">Contact</a></li>
+            </ul>
+            <!-- <div></div> -->
+            <a href="" class="border border-3 rounded border-accent text-xs px-2 py-2 uppercase">book now</a>
+        </nav>
+        <section class="flex flex-col gap-10 lg:flex-row lg:*:basic-full lg:gap-x-24">
+            <div class="flex flex-col gap-y-5 lg:gap-y-12 xl:self-center">
+                <div class="space-y-2 lg:space-y-4">
+                    <h6 class="uppercase pl-6 relative before before:h-1 before:w-4 before:top-0
+                    before:left-0 before:top-2/4 before:-translate-y-2/4">Professional Photographer</h6>
+                    <h1 class="font-bold text-5xl">john doe</h1>
+                </div>
+                <div class="flex flex-col gap-y-4 xl:p-[4rem] xl:text-2xl">
+                    <ul class="flex gap-x-5">
+                        <li class="hover:text-accent">facebook</li>
+                        <li class="hover:text-accent">twitter</li>
+                        <li class="hover:text-accent">dribbble</li>
+                    </ul>
+                    <!-- <div class="hamburger"></div> -->
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Reprehenderit temporibus voluptatem
+                        quis similique explicabo veritatis quos ratione! Esse, vitae id.</p>
+                    <a href="" class="border border-2 border-accent self-start px-2 py-1 uppercase
+                    text-xs xl:text-2xl mt-3 ml-4">view portfolio</a>    
+                </div>
+            </div>
+            <figure class="lg-max-w-[550px] lg:relative">
+                <img src="images/showcase.jpg" alt="" class="rounded h-full object-cover">
+            </figure>
+        </section>
+    </header>
+  <!-- end header -->
+
+
+
+  <main>
+    <!-- blockquote section -->
+    <section class="p-6 bg-primary text-text md:p-16
+    2xl:rounded">
+      <div class="p-2 flex flex-col gap-y-5 lg:w-3/4 
+      lg:mx-auto lg:relative lg:after lg:after:h-2
+      lg:after:w-16 lg:after:-bottom-6 lg:after:left-2/4
+      lg:after:-translate-x-2/4 lg:self-center">
+        <blockquote cite="https://www.azquotes.com/author/8044-Martin_Luther_King_Jr/tag/brother">
+          <p class="before:content-['\201c'] 
+        after:content-['\201D'] text-xl text-center 
+        lg:text-2xl">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolorum dignissimos reiciendis ut, ad
+            culpa quam,
+            accusamus minus recusandae deleniti quibusdam officiis debitis doloremque incidunt, nesciunt nostrum error
+            iure earum saepe maiores sed qui vel reprehenderit! Dolore alias, mollitia, magnam praesentium assumenda
+            tempora natus quis hic blanditiis molestiae nulla consectetur in.</p>
+        </blockquote>
+        <p class="text-center font-bold">- Martin Luther King,Jr.,<cite>Love</cite></p>
+      </div>
+    </section>
+    <!-- end blockquote section -->
+
+    <!-- about me -->
+    <section class="p-6 bg-secondary text-text flex flex-col gap-10 
+    relative md:p-16 lg:flex-row *:basic-full">
+      <div class="space-y-5 xl:self-center">
+        <div class="space-y-8 *:space-y-2 lg:relative
+        lg:after lg:after:h-5 lg:after:w-3/4
+        lg:after:bottom-0 lg:p-12">
+          <div>
+            <h6 class="text-sm pl-6 uppercase relative
+            before before:h-1 before:w-4 before:bg-accent
+            before:top-2/4 before:-translate-y-2/4
+            before:left-0 lg:text-lg">about me</h6>
+            <h2 class="text-2xl capitalize font-bold
+            lg:text-3xl">Professional Photographer</h2>
+          </div>
+          <div>
+            <p>
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit. Asperiores quod, cum dicta nam officia omnis
+              cumque repellat temporibus aspernatur deserunt? Quisquam blanditiis reprehenderit commodi! Illo
+              perferendis perspiciatis iusto nesciunt quae.
+            </p>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Error sit aliquam necessitatibus officia.
+              Nesciunt praesentium quisquam deserunt excepturi minus eum vero, reprehenderit porro modi numquam quo quod
+              aspernatur recusandae eius.
+            </p>
+            <div>
+              <h3 class="text-lg text-accent font-semibold lg:text-xl">my awards</h3>
+              <ul class="space-y-1">
+                <li class="space-x-2">
+                  <i class="fa-solid fa-angles-right">
+                    <span>Award 1</span>
+                  </i>
+                </li>
+                <li class="space-x-2">
+                  <i class="fa-solid fa-angles-right">
+                    <span>Award 2</span>
+                  </i>
+                </li>
+                <li class="space-x-2">
+                  <i class="fa-solid fa-angles-right">
+                    <span>Award 3</span>
+                  </i>
+                </li>
+              </ul>
+            </div>
+
+          </div>
+        </div>
+      </div>
+      <figure class="lg:max-w-[550px]">
+        <img src="images/about.jpg" alt="">
+      </figure>
+    </section>
+    <!-- end about me -->
+
+
+    <!-- start gallery     -->
+    <section class="p-6 bg-secondary grid md:p-16 
+    md:grid-cols-2 md:grid-rows-3 lg:grid-cols-4
+    lg:grid-rows-2">
+      <figure class="md:col-span-2 md:row-span-1
+        lg:col-span-2 lg:row-span-2 relative after 
+        after:w-full after:h-full z-10 after:top-0 
+        after:left-0 after:bg-accent after:rounded 
+        after:bg-accent/60 after:backdrop-blur-sm 
+        after:scale-x-0 after:transition 
+        hover:after:scale-x-100 after:origin-left 
+        hover:after:origin-right group">
+        <img src="images/gallery-1.jpg" alt="">
+        <figcaption class="absolute top-2/4 left-2/4
+          -translate-x-2/4  text-text transition z-[11] 
+          scale-x-0 group-hover:scale-x-100 lg:font-bold
+          xl:text-xl">gallery image</figcaption>
+      </figure>
+      <figure class="relative after 
+        after:w-full after:h-full z-10 after:top-0 
+        after:left-0 after:bg-accent after:rounded 
+        after:bg-accent/60 after:backdrop-blur-sm 
+        after:scale-x-0 after:transition 
+        hover:after:scale-x-100 after:origin-left 
+        hover:after:origin-right group">
+        <img src="images/gallery-2.jpg" alt="">
+        <figcaption class="absolute top-2/4 left-2/4
+          -translate-x-2/4  text-text transition z-[11] 
+          scale-x-0 group-hover:scale-x-100">gallery image</figcaption>
+      </figure>
+      <figure class="relative after 
+        after:w-full after:h-full z-10 after:top-0 
+        after:left-0 after:bg-accent after:rounded 
+        after:bg-accent/60 after:backdrop-blur-sm 
+        after:scale-x-0 after:transition 
+        hover:after:scale-x-100 after:origin-left 
+        hover:after:origin-right group">
+        <img src="images/gallery-3.jpg" alt="">
+        <figcaption class="absolute top-2/4 left-2/4
+          -translate-x-2/4  text-text transition z-[11] 
+          scale-x-0 group-hover:scale-x-100">gallery image</figcaption>
+      </figure>
+      <figure class="relative after 
+        after:w-full after:h-full z-10 after:top-0 
+        after:left-0 after:bg-accent after:rounded 
+        after:bg-accent/60 after:backdrop-blur-sm 
+        after:scale-x-0 after:transition 
+        hover:after:scale-x-100 after:origin-left 
+        hover:after:origin-right group">
+        <img src="images/gallery-4.jpg" alt="">
+        <figcaption class="absolute top-2/4 left-2/4
+          -translate-x-2/4  text-text transition z-[11] 
+          scale-x-0 group-hover:scale-x-100">gallery image</figcaption>
+      </figure>
+      <figure class="relative after 
+        after:w-full after:h-full z-10 after:top-0 
+        after:left-0 after:bg-accent after:rounded 
+        after:bg-accent/60 after:backdrop-blur-sm 
+        after:scale-x-0 after:transition 
+        hover:after:scale-x-100 after:origin-left 
+        hover:after:origin-right group">
+        <img src="images/gallery-5.jpg" alt="">
+        <figcaption class="absolute top-2/4 left-2/4
+          -translate-x-2/4  text-text transition z-[11] 
+          scale-x-0 group-hover:scale-x-100">gallery image</figcaption>
+      </figure>
+    </section>
+    <!-- end gallery -->
+
+    <!-- start skills  -->
+    <section class="p-6 flex flex-col gap-y-10 bg-primary 
+    text-text md:p-16 lg:gap-x-10 lg:flex-row-reverse
+    *:basis-full">
+      <div class="space-y-5 *:space-y-2 lg:self-center 
+      xl:space-y-10">
+        <div>
+          <h6 class="text-sm pl-6 uppercase relative
+          before before:h-1 before:w-4 before:bg-accent
+          before:top-2/4 before:-translate-y-2/4 
+          before:left-0 lg:text-lg">My Skills</h6>
+          <h2 class="text-2xl capitalize font-bold 
+          lg:text-3xl">I Am experienced in the folowing fields</h2>
+        </div>
+        <div class="space-y-2">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem modi nam est atque soluta mollitia
+            cupiditate
+            explicabo alias ipsum impedit?</p>
+        </div>
+        <div class="space-y-5 *:space-y-2 xl:space-y-8">
+          <div>
+            <h5 class="font-bold text-accent">Photographey</h5>
+            <div class="h-6 w-full rounded-full bg-secondary
+              relative before before:top-0 before:left-0 before:h-6
+              before:w-[95%] before:rounde-full z-10 pl-4">95%</div>
+          </div class="font-bold text-accent">
+          <div>
+            <h5 class="font-bold text-accent">Design Thingking</h5>
+            <div class="h-6 w-full rounded-full bg-secondary
+              relative before before:top-0 before:left-0 before:h-6
+              before:w-[90%] before:rounded-full z-10 pl-4">90%</div>
+          </div>
+          <div>
+            <h5 class="font-bold text-accent">Video Graphy</h5>
+            <div class="h-6 w-full rounded-full bg-secondary
+              relative before before:top-0 before:left-0 before:h-6
+              before:w-[80%] before:rounde-full z-10 pl-4">85%</div>
+          </div>
+          <div>
+            <h5 class="font-bold text-accent">Social Innovation</h5>
+            <div class="h-6 w-full rounded-full bg-secondary
+              relative before before:top-0 before:left-0 before:h-6
+              before:w-[85%] before:rounde-full z-10 pl-4">85%</div>
+          </div>
+        </div>
+      </div>
+      <figure class="lg:max-w-[550px] xl:relative xl:before
+      xl:before:top-0 xl:before:left-0 xl:before:h-full
+      xl:before:w-5 xl:pl-20">
+        <img src="images/skills.jpg" alt="">
+      </figure>
+    </section>
+    <!-- end skils -->
+
+    <!-- start recent works -->
+    <section class="p-6 flex flex-col gap-y-10 bg-secondary
+    text-text lg:gap-x-10 lg:flex-row-reverse md:p-16 2xl:rounded">
+      <div class="space-y-5 *:space-y-2 lg:self-center xl:space-y-10">
+        <div>
+          <div>
+            <h6 class="text-sm pl-6 uppercase relative
+            before before:h-1 before:w-4 before:bg-accent
+            before:top-2/4 before:-translate-y-2/4
+            before:left-0 lg:text-lg">My Portfolio</h6>
+            <h2 class="text-2xl capitalize font-bold 
+            lg:text-3xl">Recent Works</h2>
+          </div>
+          <div>
+            <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt cumque asperiores, sed nemo sapiente
+              harum a accusamus laborum esse distinctio saepe ex unde fugit nisi nulla debitis ratione atque mollitia
+              reiciendis! Commodi quis quibusdam modi. Nemo, deleniti. Rerum esse eos voluptas consequuntur beatae,
+              repudiandae officiis commodi animi eaque quisquam deleniti!</p>
+            <p>
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quos maxime laboriosam quibusdam modi tenetur
+              iure aut sequi, voluptas dolores consequuntur voluptatum autem deserunt, debitis eveniet esse rem officia
+              doloremque itaque.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="grid gap-y-5 md:grid-cols-12 md:grid-rows-12
+      md:gap-0">
+        <figure class="md:col-start-1 md:col-end-9 md:row-start-1
+         md:row-end-7 md:transition-all md:hover:scale-110
+         md:grayscale md:hover:grayscale-0">
+          <img src="images/portfolio-1.jpg" alt="">
+        </figure>
+        <figure class="md:col-start-7 md:-col-end-1 md:row-start-3
+         md:-row-end-1 md:transition-transform 
+         md:hover:scale-110 ">
+          <img src="images/portfolio-2.jpg" alt="">
+        </figure>
+      </div>
+    </section>
+    <!-- end recent works -->
+
+    <!-- start services -->
+    <section class="p-6 flex flex-col gap-y-10 bg-primary
+    text-text lg:gap-x-10 lg:flex-row *:basic-full md:p-16">
+      <div class="space-y-5 *:space-y-2 lg:self-center
+      xl:space-y-10">
+        <div>
+          <h6 class="text-sm pl-6 uppercase relative
+            before before:h-1 before:w-4 before:bg-accent
+            before:top-2/4 before:-translate-y-2/4
+            before:left-0 lg:text-lg">why choose me</h6>
+          <h2 class="text-2xl capitalize font-bold 
+            lg:text-3xl">Best Services for you</h2>
+        </div>
+        <div>
+          <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Atque commodi esse amet voluptatibus perspiciatis
+            tempora corrupti reprehenderit enim ad hic.</p>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto nostrum aliquam architecto suscipit dolorum
+            laboriosam beatae enim a dolores? Officia?</p>
+        </div>
+        <a href="" class="uppercase inline-block p-2 border-2 border-accent
+        self-start text-xs rounded sm:text-lg sm:px-4">Learn More</a>
+      </div>
+      <div>
+      </div>
+      <div class="grid gap-5 *:flex *:flex-col *:gap-y-5
+      *:items-center *:border-2 *:border-accent *:rounded
+      *:p-8 sm:grid-cols-2">
+        <div>
+          <figure class="h-28">
+            <img src="images/service-1.png" alt="">
+          </figure>
+          <h5 class="text-xl text-accent text-center">Wedding</h5>
+          <p class="text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+        <div>
+          <figure class="h-28">
+            <img src="images/service-2.png" alt="">
+          </figure>
+          <h5 class="text-xl text-accent text-center">Wedding</h5>
+          <p class="text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+        <div>
+          <figure class="h-28">
+            <img src="images/service-3.png" alt="">
+          </figure>
+          <h5 class="text-xl text-accent text-center">Company Profile</h5>
+          <p class="text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+        <div>
+          <figure class="h-28">
+            <img src="images/service-4.png" alt="">
+          </figure>
+          <h5 class="text-xl text-accent text-center">Video Graphy</h5>
+          <p class="text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+      </div>
+    </section>
+    <!-- end services -->
+
+    <!-- start testimonails -->
+    <section class="p-6 flex flex-col gap-y-10 bg-secondary
+    text-text lg:gap-x-10 lg:flex-row md:p-16 
+    2xl:rounded">
+      <div class="flex flex-col gap-y-5 *:space-y-2
+      xl:gap-y-10">
+        <div>
+          <h6 class="text-sm pl-6 uppercase relative
+            before before:h-1 before:w-4 before:bg-accent
+            before:top-2/4 before:-translate-y-2/4
+            before:left-0 lg:text-lg">testimonials</h6>
+          <h2 class="text-2xl capitalize font-bold 
+            lg:text-3xl">what my cliens say</h2>
+        </div>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia nisi possimus eos facilis nobis doloremque
+          iusto aliquid, earum laudantium dolores.</p>
+        <a href="" class="uppercase inline-block p-2 border-2 border-accent
+        self-start text-xs rounded sm:text-lg sm:px-4">Testimonials</a>
+      </div>
+      <div class="flex flex-col gap-y-5">
+        <figure class="h-8 self-end">
+          <img src="images/testimonial-quote.png" alt="">
+        </figure>
+        <p class="p-8 text-primary rounded after 
+        after:bg-accent after:h-full after:w-full 
+        relative after:top-0 after:left-0 after:rounded after:-z-[1]
+        z-[1] after:scale-y-100 after:hover:scale-y-0 
+        after:transition-transform hover:text-text
+         hover:border-accent hover:border-8
+        ">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatem assumenda facere autem aliquid eligendi,
+          laudantium quaerat corrupti ipsa non veniam in beatae voluptates quis architecto vero hic perspiciatis quam?
+          Non ipsum aut quaerat, voluptatibus iure sed neque reiciendis nemo illo rem officia quas beatae, suscipit
+          tempora autem minus quibusdam accusamus!</p>
+        <div class="grid grid-cols-2 grid-rows-2 self-start mt-5">
+          <figure class="row-span-2 p-2 border-4 
+             border-accent rounded-full animate-bounce">
+            <img src="images/client.jpg" alt="" class="size-28 rounded-full object-top">
+          </figure>
+          <h6 class="self-end ml-4 text-accent">Jane Doe</h6>
+          <p class="ml-4 mt-1">Ceo at XYZ</p>
+        </div>
+      </div>
+    </section>
+    <!-- end testimonials -->
+
+    <!-- start news -->
+    <section class="p-6 flex flex-col gap-y-10 bg-primary
+    text-text lg:gap-x-10 lg:flex-row *:basic-full md:p-16">
+      <div class="space-y-5 *:space-y-2 lg:self-center
+      xl:space-y-10">
+        <div>
+          <h6 class="text-sm pl-6 uppercase relative
+            before before:h-1 before:w-4 before:bg-accent
+            before:top-2/4 before:-translate-y-2/4
+            before:left-0 lg:text-lg">news</h6>
+          <h2 class="text-2xl capitalize font-bold 
+            lg:text-3xl">Across the world of Photographey</h2>
+        </div>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae magni ex consectetur culpa libero
+          mollitia dignissimos tenetur minus commodi quibusdam ipsum beatae vel deserunt assumenda sed, nobis dolore,
+          necessitatibus eius rerum consequatur ratione at sequi labore. Asperiores distinctio et iusto facilis minima
+          iste perferendis inventore impedit?
+          Fuga voluptatibus expedita ratione!</p>
+        <a href="" class="uppercase inline-block p-2 border-2 border-accent
+        self-start text-xs rounded 
+        sm:text-base sm:px-4 lg:text-sm">View News</a>
+      </div>
+      <div class="grid gap-y-5 
+       sm:grid-cols-2 sm:grid-rows-
+       [min-content] sm:gap-x-5 ">
+        <div class="grid 
+        sm:grid-rows-subgrid 
+        sm:row-span-5 gap-y-4 
+        p-6 rounded bg-secondary 
+        shadow-lg shadow-primary 
+        border-t-2 border-accent">
+          <figure>
+            <img src="images/news-1.jpg" alt="">
+          </figure>
+          <h3 class="font-bold text-xl">Model Photoshot</h3>
+          <h6 class="text-accent">Dec 24,2027</h6>
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Soluta ducimus, excepturi inventore voluptates
+            ius o harum aliquam consectetur! Inventore,
+            totam repellendus.</p>
+          <a href="" class="uppercase
+            p-2 border-2 border-accent 
+            self-start justify-self-start 
+            px-4 py-2 rounded flex items-center
+            group lg:text-sm">
+            <span>Read More</span>
+            <i class="fa-solid 
+              fa-angles-right text-accent 
+              ml-2 group-hover:translate-x-2
+              transition-transform"> >> </i>
+          </a>
+        </div>
+        <div class="grid 
+        sm:grid-rows-subgrid 
+        sm:row-span-5 gap-y-4 
+        p-6 rounded bg-secondary shadow-lg
+        shadow-primary border-t-2 
+        border-accent">
+          <figure>
+            <img src="images/news-2.jpg" alt="" class="object-[65%]">
+          </figure>
+          <h3 class="font-bold text-xl">Model Photoshot</h3>
+          <h6 class="text-accent">Dec 24,2027</h6>
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Soluta ducimus, excepturi inventore voluptates
+            iusto harum aliquam consectetur! Inventore,
+            totam repellendus.</p>
+          <a href="" class="uppercase
+            p-2 border-2 border-accent 
+            self-start justify-self-start 
+            px-3 py-2 rounded flex items-center
+            group">
+            <span>Read More</span>
+            <i class="fa-solid 
+              fa-angles-right text-accent 
+              ml-2 group-hover:translate-x-2
+              transition-transform"> >> </i>
+          </a>
+        </div>
+      </div>
+      </div>
+      <div></div>
+    </section>
+
+
+    <!-- start contact -->
+    <section class="p-6 flex flex-col gap-y-10 bg-secondary
+    text-text lg:flex-row lg:self-center *:basic-full md:p-16 2xl:rounded">
+      <div class="flex flex-col gap-y-5 xl:gap-y-10 
+      lg:self-center *:space-y-2">
+        <div>
+          <h6 class="text-sm pl-6 uppercase relative
+            before before:h-1 before:w-4 before:bg-accent
+            before:top-2/4 before:-translate-y-2/4
+            before:left-0 lg:text-lg">lets talk</h6>
+          <h2 class="text-2xl capitalize font-bold 
+            lg:text-3xl">Keep in touch</h2>
+        </div>
+        <p>
+          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellat cumque facilis ab dicta iste repudiandae
+          cum ipsam necessitatibus libero minima?
+        </p>
+        <a href="#" class="uppercase
+            p-2 border-2 border-accent 
+            self-start justify-self-start 
+            px-3 py-2 rounded sm:text-lg sm:px-4">lets chat</a>
+      </div>
+      <figure class="lg:max-w-[550px]">
+        <img src="images/contact.jpg" alt="">
+      </figure>
+    </section>
+    <!-- end contact-->
+  </main>
+
+  <!-- start footer -->
+  <footer class="p-6 flex flex-col gap-y-10 bg-primary
+  text-text md:p-16 lg:gap-x-10 lg:flex-row
+  *:basic-full">
+    <div class="flex flex-col gap-y-5 xl:gap-y-10 
+      lg:self-center *:space-y-2">
+    <figure class="flex flex-col gap-y-5">
+      <img src="images/form.jpg" alt="">
+    </figure>
+    <form class="flex flex-col gap-y-2 *:px-4 *:py-2 *:rounded
+    *:outline-none h-full">
+      <input type="text" placeholder="name" 
+      class="bg-accent text-text placeholder:text-text/80
+      h-12 sm:h-16">
+      <input class="bg-accent text-text placeholder:text-text/80
+      h-12 sm:h-16" type="email" placeholder="email">
+      <textarea placeholder="message" class="bg-accent text-text placeholder:text-text/80
+      h-48 lg:h-full"></textarea>
+      <input type="submit" value="submit" class="
+      border border-2 border-accent cursor-pointer text-text placeholder:text-text/80
+      h-12 sm:h-16">
+    </form>
+  </div>
+  <div class="flex flex-col gap-y-5 lg:self-center xl:gap-y-10
+  *:space-y-2">
+    <div>
+      <h6 class="text-sm pl-6 uppercase relative
+              before before:h-1 before:w-4 before:bg-accent
+              before:top-2/4 before:-translate-y-2/4
+              before:left-0 lg:text-lg">lets talk</h6>
+      <h2 class="text-2xl capitalize font-bold 
+              lg:text-3xl">keep in touch</h2>
+    
+    </div>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quod voluptate aspernatur nesciunt nihil explicabo iusto
+      porro nam mollitia sint consequatur.</p>
+  </div>
+  <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-2
+  xl:grid-cols-1 xl:px-10">
+    <div class="grid grid-cols-[112px_1fr] grid-rows-2
+    gap-x-5 gap-y-2">
+       <figure class="flex flex-col gap-y-5">
+          <img class="w-28" src="images/contact-icon-1.png" alt="">
+       </figure>
+          <h6 class="self-end text-accent">Phone Number</h6>
+          <p>09370256305</p>
+    </div>
+    <div class="grid grid-cols-[112px_1fr] grid-rows-2
+    gap-x-5 gap-y-2">
+      <figure class="flex flex-col gap-y-5">
+        <img class="w-28" src="images/contact-icon-2.png" alt="">
+      </figure>
+      <h6 class="self-end text-accent">Email address</h6>
+      <p>cool@cool.com</p>
+    </div>
+     <div class="grid grid-cols-[112px_1fr] grid-rows-2
+    gap-x-5 gap-y-2">
+      <figure class="flex flex-col gap-y-5">
+        <img class="w-28" src="images/contact-icon-3.png" alt="">
+      </figure>
+      <h6 class="self-end text-accent">Websites</h6>
+      <p>www.cool.com</p>
+    </div>
+    <div class="grid grid-cols-[112px_1fr] grid-rows-2
+    gap-x-5 gap-y-2">
+      <figure class="flex flex-col gap-y-5">
+        <img class="w-28" src="images/contact-icon-4.png" alt="">
+      </figure>
+      <h6 class="self-end text-accent">adress</h6>
+      <p>hashtgerd</p>
+    </div>
+  </div>
+  </footer>
+<!-- end footer -->
+</body>
+<script src="src/script.js"></script>
+</html>
